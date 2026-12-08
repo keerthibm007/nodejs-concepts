@@ -1,4 +1,4 @@
-# Node.js Fundamentals
+# Node.js Core Fundamentals – Modules, FS, OS, Path & HTTP
 
 A collection of small, numbered Node.js scripts that walk through the core concepts of the runtime — globals, the CommonJS module system, built-in modules (`os`, `path`, `fs`, `http`), synchronous vs. asynchronous file I/O, and using npm packages. Each file is self-contained and can be run on its own.
 
